@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Chat</title>
+    <!-- 这行把 style.css 接进来 -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- 你的聊天界面骨架放进 body 里面 -->
+    <div class="app">
+      <!-- 左侧边栏 -->
+      <aside class="sidebar">
+        <button class="new-chat">+ 新建对话</button>
+        <nav class="history">
+          <div class="history-item active">AI 界面布局练习</div>
+          <div class="history-item">设计变量与颜色规范</div>
+          <div class="history-item">交互动效参数调试</div>
+        </nav>
+      </aside>
+
+      <!-- 右侧主对话区 -->
+      <main class="chat-main">
+        <header class="chat-header">Gemini Design Studio</header>
+
+        <section class="messages">
+          <div class="msg ai">你好！这是你的第一个网页端 AI 聊天界面骨架。</div>
+          <div class="msg user">太棒了，我现在试着调一下它的间距和圆角！</div>
+          <div class="msg ai">做得好，我已经看到了效果</div>
+        </section>
+
+        <!-- 输入区域 -->
+        <footer class="input-area">
+          <input type="text" placeholder="请输入" />
+          <button class="send-btn">发送</button>
+        </footer>
+      </main>
+    </div>
+
+    <!--这行把 script.js 接进来，让页面拥有交互能力 -->
+    <script src="./script.js"></script>
+  </body>
+</html>

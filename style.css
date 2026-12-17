@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #0f1115;
+  color: #e5e7eb;
+}
+
+/* 外层容器：左右两栏 Flex 布局 */
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+/* 左侧边栏：固定宽度 240px */
+.sidebar {
+  width: 260px;
+  background: #161920;
+  border-right: 1px solid #262a34;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.new-chat {
+  padding: 10px 12px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.history {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.history-item {
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+.history-item.active {
+  background: #222631;
+  color: #fff;
+}
+
+/* 右侧主区：flex: 1 自动占满剩余宽度，内部上下三段式 */
+.chat-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.chat-header {
+  padding: 16px 24px;
+  border-bottom: 1px solid #262a34;
+  font-weight: 600;
+}
+
+/* 消息流：flex: 1 撑开中间高度 */
+.messages {
+  flex: 1;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow-y: auto;
+}
+
+.msg {
+  max-width: 70%;
+  padding: 12px 16px;
+  line-height: 1.5;
+  font-size: 15px;
+}
+
+.msg.ai {
+  background: #1c2029;
+  align-self: flex-start;
+  border-radius: 12px 12px 12px 0;
+}
+
+.msg.user {
+  background: #2563eb;
+  color: #fff;
+  align-self: flex-end;
+  border-radius: 12px 12px 0 12px;
+}
+
+/* 底部输入区 */
+.input-area {
+  padding: 16px 24px;
+  border-top: 1px solid #262a34;
+  display: flex;
+  align-items: stretch;
+  gap: 12px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1px solid #2e3340;
+  background: #161920;
+  color: #fff;
+  outline: none;
+}
+
+.send-btn {
+  padding: 0 20px;
+  border-radius: 10px;
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* 当可用宽度小于等于 768px 时生效 */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 180px;
+    padding: 12px;
+  }
+
+  .message {
+    padding: 16px;
+  }
+
+  .msg {
+    max-width: 85%:
+  }
+}
